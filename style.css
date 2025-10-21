@@ -1,0 +1,98 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #5a1e1e, #f5e1d0);
+  color: #3a1b1b;
+}
+
+header {
+  background: linear-gradient(to right, #7b2e2e, #f1c5a8);
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a.active, nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  margin: 20px;
+  color: #5a1e1e;
+}
+
+.profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  width: 180px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(90, 30, 30, 0.4);
+}
+
+.profile-info {
+  max-width: 400px;
+  background: rgba(255, 245, 235, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  color: #3b1a1a;
+  backdrop-filter: blur(8px);
+}
+
+.gallery-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 20px;
+}
+
+.gallery-item {
+  background: rgba(255, 245, 240, 0.9);
+  padding: 15px;
+  border-radius: 12px;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(90, 30, 30, 0.4);
+  text-align: center;
+  color: #4a2020;
+}
+
+.gallery-item img {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #b37a6f;
+}
+
+.contact {
+  text-align: center;
+  padding: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #5a1e1e;
+  color: #fff5ee;
+}
